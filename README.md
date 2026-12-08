@@ -44,6 +44,7 @@ Key digital payment platforms essential for everyday transactions, transit, and 
 
 - [Alipay Tour Pass / International](https://www.alipay.com/) - Essential mobile payment platform enabling international bank card integration for foreign visitors.
 - [WeChat Pay (International Cards)](https://pay.weixin.qq.com/) - Integrated messaging and payment app supporting international credit cards for everyday mobile payments.
+- [IMBA Wallet](https://imbawallet.com/) — Multi-chain crypto wallet (USDT, TON, BTC) issuing 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay) and instant QR travel eSIMs covering China and 150+ countries.
 
 ## Transportation
 
