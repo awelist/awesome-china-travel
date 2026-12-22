@@ -43,6 +43,7 @@ Essential government entry portals, visa requirements, transit visa exemptions, 
 Key digital payment platforms essential for everyday transactions, transit, and services across China.
 
 - [Alipay Tour Pass / International](https://www.alipay.com/) - Essential mobile payment platform enabling international bank card integration for foreign visitors.
+- [Alipay Troubleshooting Checker](https://www.shenzhendecoded.com/en/tools/alipay-fix-checker) - Suggests steps for visitors facing failed QR scans, declined foreign cards, or verification delays.
 - [WeChat Pay (International Cards)](https://pay.weixin.qq.com/) - Integrated messaging and payment app supporting international credit cards for everyday mobile payments.
 
 ## Transportation
