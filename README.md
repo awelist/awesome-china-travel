@@ -87,6 +87,7 @@ Mapping platforms, SIM services, and digital connectivity tools tailored for tra
 - [Baidu Maps (Baidu Ditu)](https://map.baidu.com/) - Comprehensive mapping app providing real-time navigation and public transit routes across Chinese cities.
 - [Amap (Gaode Ditu)](https://www.amap.com/) - Widely used navigation and ride-hailing integrated mapping system.
 - [Nihao Mobile](https://www.nihaomobile.com/) - English-language SIM card and mobile service provider designed for international travelers and expats.
+- [Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator) - Standalone 4G cellular pocket voice translator designed for real-time multilingual conversation during travel without relying on smartphone apps.
 
 ## Safety & Cultural Etiquette
 
