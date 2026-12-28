@@ -1,41 +1,96 @@
-doc "Awesome Name" {
+doc "Awesome China Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in China, covering official portals, transport, region guides, navigation, and payment systems.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | China is a vast East Asian destination seamlessly blending ancient dynastic history, imperial architectural monuments, rapid high-speed rail networks, and diverse regional landscapes. This list is intended for cultural historians, architectural explorers, high-speed rail travelers, and heritage researchers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential government entry portals, visa requirements, transit visa exemptions, and climate updates.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [China National Tourist Office (Visit China)](http://www.cnto.org.cn/) - Official tourism board detailing cultural heritage sites, regional destinations, and visitor information.
+    | - [China Visa Application Service Center](https://www.visaforchina.cn/) - Official service portal for processing entry visas, appointments, and consular requirements worldwide.
+    | - [National Immigration Administration (NIA)](https://en.nia.gov.cn/) - Official government information on visa-free entry policies, 144-hour transit visas, and port-of-entry regulations.
+    | - [China Meteorological Administration (CMA)](http://www.cma.gov.cn/en2014/) - National meteorological service monitoring forecasts, weather warnings, and seasonal climate conditions.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Digital Payments & Super Apps" {
+    | Key digital payment platforms essential for everyday transactions, transit, and services across China.
+    |
+    | - [Alipay Tour Pass / International](https://www.alipay.com/) - Essential mobile payment platform enabling international bank card integration for foreign visitors.
+    | - [WeChat Pay (International Cards)](https://pay.weixin.qq.com/) - Integrated messaging and payment app supporting international credit cards for everyday mobile payments.
+  }
+
+  section "Transportation" {
+    | Navigating high-speed rail networks, domestic aviation, and city metro systems.
+    |
+    | - [12306 China Railway Official](https://www.12306.cn/en/) - Official national rail booking platform for high-speed (G/D trains) and conventional train tickets.
+    | - [Trip.com Railway & Flights](https://www.trip.com/) - Primary English booking engine for Chinese domestic train tickets, flights, and hotel bookings.
+    | - [Air China](https://www.airchina.com.cn/en/) - National flag carrier connecting major international gateways and domestic destinations.
+    | - [China Southern Airlines](https://www.csair.com/en/) - Major domestic and international carrier centered around Asian and southern transit hubs.
+    | - [China Eastern Airlines](https://www.ceair.com/) - Key airline servicing domestic, regional, and international air routes across East China.
+  }
+
+  section "Destinations & Regions" {
+    section "Beijing & North" {
+      | - [Visit Beijing](https://english.beijing.gov.cn/) - Official municipal travel portal detailing the Forbidden City, Great Wall sections, and cultural landmarks.
+      | - [Beijing Subway Official](https://www.bjsubway.com/) - Official transit map, fare calculator, and route planner for the Beijing subway network.
+    }
+
+    section "Shanghai & East Coast" {
+      | - [Meet in Shanghai](https://www.meet-in-shanghai.net/) - Official city tourism portal for exploring The Bund, French Concession, and modern districts.
+      | - [Shanghai Metro](https://www.shmetro.com/) - Official guide for navigating Shanghai's extensive urban metro network.
+    }
+
+    section "Sichuan & Southwest" {
+      | - [Sichuan Tourism Bureau](http://www.sc.gov.cn/) - Official regional portal for Chengdu, Giant Panda breeding bases, and Jiuzhaigou National Park.
+      | - [Yunnan Travel Guide](http://www.yn.gov.cn/) - Visitor resources for exploring Kunming, Dali, Lijiang Old Town, and Shangri-La.
+    }
+
+    section "Guangdong & Greater Bay Area" {
+      | - [Guangzhou Travel](http://www.guangzhou.gov.cn/) - Official tourism guide for Canton cultural sites, modern urban architecture, and transit links to Hong Kong/Macau.
+    }
+
+    section "Silk Road & Northwest" {
+      | - [Dunhuang & Mogao Grottoes Official](https://www.dhmg.org/) - Visitor center portal for ticket reservations and heritage guides to UNESCO Silk Road sites.
     }
   }
 
+  section "Navigation & Connectivity" {
+    | Mapping platforms, SIM services, and digital connectivity tools tailored for travelers in China.
+    |
+    | - [Baidu Maps (Baidu Ditu)](https://map.baidu.com/) - Comprehensive mapping app providing real-time navigation and public transit routes across Chinese cities.
+    | - [Amap (Gaode Ditu)](https://www.amap.com/) - Widely used navigation and ride-hailing integrated mapping system.
+    | - [Nihao Mobile](https://www.nihaomobile.com/) - English-language SIM card and mobile service provider designed for international travelers and expats.
+  }
+
+  section "Safety & Cultural Etiquette" {
+    | Practical advice on emergency contacts, registration requirements, and local customs.
+    |
+    | - [Foreigner Temporary Residence Registration](https://en.nia.gov.cn/) - Official overview regarding police registration rules required when staying outside commercial hotels.
+    | - [110 China Police Assistance](http://www.mps.gov.cn/) - National emergency contact number for immediate police assistance across mainland China.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +101,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
