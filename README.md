@@ -74,6 +74,7 @@ Navigating high-speed rail networks, domestic aviation, and city metro systems.
 
 ### Guangdong & Greater Bay Area
 
+- [Guangdong Local Travel](https://travel.guangdonglocal.com/) - Independent English-language guides to Guangzhou and Guangdong: Cantonese food and dim sum, wholesale markets, herbal tea and TCM culture, visa-free entry, payments and day trips.
 - [Guangzhou Travel](http://www.guangzhou.gov.cn/) - Official tourism guide for Canton cultural sites, modern urban architecture, and transit links to Hong Kong/Macau.
 
 ### Silk Road & Northwest
